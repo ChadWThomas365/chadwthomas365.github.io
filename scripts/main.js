@@ -11,7 +11,7 @@ myImage.addEventListener("click", () => {
 
 let myButton = document.querySelector("button");
 let myHeading = document.querySelector("h1");
-<!--
+/*
 function setUserName() {
   const myName = prompt(
     "Please enter your name. This is the name you want www.chadwthomas.com to display as a greeting. Chad will not save your name on his computer.",
@@ -33,7 +33,7 @@ if (!localStorage.getItem("name")) {
   const storedName = localStorage.getItem("name");
   myHeading.textContent = `Hello, ${storedName}!`;
 }
--->
+*/
 myButton.addEventListener("click", () => {
   setUserName();
 });
