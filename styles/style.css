@@ -13,6 +13,13 @@ h1 {
 h2 {
   font-size: 40px;
   text-align: center;
+  background-color: #ed7419;
+}
+
+h3 {
+  font-size: 36px;
+  text-align: center;
+  background-color: #ed7419;
 }
 
 h4 {
@@ -22,7 +29,7 @@ h4 {
 }
 
 h5 {
-  font-size: 24px;
+  font-size: 26px;
   text-align: left;
 }
 
@@ -32,14 +39,14 @@ h6 {
 }
 
 ul {
-  font-size: 24px;
+  font-size: 22px;
   line-height: 2;
   letter-spacing: 1px;
   text-align: center;
 }
 
 li {
-  font-size: 24px;
+  font-size: 18px;
   line-height: 2;
   letter-spacing: 1px;
   text-align: left;
@@ -72,10 +79,10 @@ nav {
 body p {
   text-indent: 2em;
   text-align: left;
-  font-size: 24px;
+  font-size: 18px;
 }
 footer {
-  text-align:center;
-  font-size:10px;
+  text-align: center;
+  font-size: 10px;
   background-color: #ed7419;
 }
